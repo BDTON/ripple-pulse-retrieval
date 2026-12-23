@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the technical report for these results."
+title: "Ripple Pulse Retrieval: Search speed and answer quality"
+authors:
+  - name: "Bio-Engineered Mechanics LLC"
+date-released: 2026-12-23
+url: "https://rprer.com/research/"
+repository-code: "https://github.com/BDTON/ripple-pulse-retrieval"

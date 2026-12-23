@@ -1,0 +1,6 @@
+test,date,system,records,attempts,completed,p50_ms,p95_ms,p99_ms,observed_max_ms,ndcg_at_10,recall_at_10,evidence_found,evidence_total,strict_supported_answers,typical_finish_ms,input_tokens,source,additional_source
+BrowseComp-Plus ID retrieval,2026-12-02,MITRE + PRISM,100195,830,830,28.81676900142338,39.12791299808305,57.18612299824599,110.97637300554197,0.0163,0.0173,,,,,,https://pavona.locker/measured/,https://pavona.locker/measured/benchmark-results-2026-12-09.csv
+BrowseComp-Plus ID retrieval,2026-12-02,Pyserini BM25,100195,830,830,34.01886799838394,71.11512598930858,103.84251500363462,357.838317999267,0.0163,0.0173,,,,,,https://pavona.locker/measured/,https://pavona.locker/measured/benchmark-results-2026-12-09.csv
+Energy answers,2026-12-10,MITRE + PRISM,8645,32,32,,,,,,,24,24,12,526.32,26354,https://pavona.locker/measured/,
+Energy answers,2026-12-10,Tantivy BM25,8645,32,32,,,,,,,12,24,8,523.65,56392,https://pavona.locker/measured/,
+Energy answers,2026-12-10,Tantivy exact-query,8645,32,32,,,,,,,24,24,10,530.69,26354,https://pavona.locker/measured/,
